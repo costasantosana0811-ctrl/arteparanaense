@@ -1,8 +1,8 @@
 const botoesCurtir = document.querySelectorAll(".curtir");
 botoesCurtir.forEach(function(botaoCurtir){
 let curtir = false;
-botaoCurtir.addEventListener("click", curtir);
-function curtir(){
+botaoCurtir.addEventListener("click", curtir, alternarCurtida);
+function alternarCurtidacurtir(){
     const contador = botaoCurtir.querySelector("span");
     if(curtiu == false){
         contador.textContent++;
