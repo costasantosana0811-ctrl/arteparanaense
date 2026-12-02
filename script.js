@@ -5,10 +5,10 @@ botaoCurtir.addEventListener("click", curtir, alternarCurtida);
 function alternarCurtidacurtir(){
     const contador = botaoCurtir.querySelector("span");
     if(curtiu == false){
-        contador.textContent + 1;
+        contador.textContent ++;
         curtiu = true;}
         else{
-            contador.textContent - 1;
+            contador.textContent --;
             curtiu = false;
         }
 }
